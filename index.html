@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دوائي — تحميل تطبيق منبّه مواعيد الدواء للأندرويد</title>
+  <meta name="description" content="حمّل تطبيق دوائي للأندرويد (APK) لمساعدة المرضى على تذكّر مواعيد الأدوية عبر إشعارات محلية دقيقة تعمل حتى عند إغلاق التطبيق وبدون إنترنت." />
+  <link rel="icon" type="image/png" href="./assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="./assets/app-icon.png" alt="شعار تطبيق دوائي" width="42" height="42" class="brand-icon" />
+        <div>
+          <span class="brand-name">دوائي</span>
+          <span class="brand-sub">تطبيق منبّه الدواء</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="التنقل">
+        <a href="#features">المميزات</a>
+        <a href="#how-to-install">طريقة التثبيت</a>
+        <a href="#download" class="nav-cta">تحميل APK</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>لا تفوّت جرعة دواء بعد اليوم</h1>
+          <p class="hero-desc">
+            تطبيق أندرويد حديث ومجاني صُمم خصيصاً لمساعدة المرضى وكبار السن على الالتزام بمواعيد أدويتهم بدقة، مع إشعارات محلية رنّانة تعمل حتى عند قفل الشاشة وبدون اتصال بالإنترنت.
+          </p>
+
+          <div class="download-box" id="download">
+            <a href="./downloads/dawai-v1.0.apk" download="Dawai-v1.0.apk" class="btn-download-primary" id="btn-apk-download">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>
+                <strong>تحميل التطبيق للأندرويد (APK)</strong>
+                <small id="apk-meta-label">الإصدار 1.0.0 • الحجم 55.8 ميجابايت • أندرويد 7.0+</small>
+              </span>
+            </a>
+
+            <div class="download-meta-row">
+              <span>✓ مجاني بالكامل</span>
+              <span>✓ بدون إعلانات</span>
+              <span>✓ خصوصية محلية 100%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Modern Phone Preview -->
+        <div class="hero-preview-col">
+          <div class="phone-frame" id="phone-preview" data-theme="light">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="pm-topbar">
+                <div class="pm-brand">
+                  <img src="./assets/app-icon.png" alt="" width="28" height="28" />
+                  <div>
+                    <strong>دوائي</strong>
+                    <small>رفيقك الصحي اليومي</small>
+                  </div>
+                </div>
+                <button type="button" class="pm-theme-btn" id="btn-preview-theme" title="تبديل المظهر داخل المعاينة" aria-label="تبديل الوضع الليلي والنهاري">
+                  <span id="pm-theme-icon">🌙</span>
+                </button>
+              </div>
+
+              <div class="pm-week-strip">
+                <span>ثلا<br><strong>23</strong></span>
+                <span>أرب<br><strong>24</strong></span>
+                <span class="active">جمعة<br><strong>25</strong></span>
+                <span>سبت<br><strong>26</strong></span>
+                <span>أحد<br><strong>27</strong></span>
+              </div>
+
+              <div class="pm-hero-card">
+                <div class="pm-hero-row">
+                  <div>
+                    <span class="pm-badge">الجرعة القادمة</span>
+                    <h3>أموكسيسيلين</h3>
+                    <p>1 قرص • بعد الأكل • 04:00 م</p>
+                  </div>
+                  <div class="pm-ring" id="pm-ring">
+                    <span id="pm-ring-text">67%</span>
+                  </div>
+                </div>
+                <div class="pm-hero-btns">
+                  <button type="button" id="btn-demo-take" class="pm-btn-white">✓ تم تناول الدواء</button>
+                  <button type="button" id="btn-demo-snooze" class="pm-btn-ghost">تأجيل 15 د</button>
+                </div>
+              </div>
+
+              <div class="pm-dose-card">
+                <div class="pm-dose-icon teal">💊</div>
+                <div class="pm-dose-info">
+                  <strong>منظّم الضغط</strong>
+                  <small>1 حبة • قبل الأكل</small>
+                </div>
+                <span class="pm-status done" id="pm-demo-status">✓ تم الشرب</span>
+              </div>
+
+              <div class="pm-dose-card">
+                <div class="pm-dose-icon amber">🧪</div>
+                <div class="pm-dose-info">
+                  <strong>فيتامين د 1000</strong>
+                  <small>1 كبسولة • مع الأكل</small>
+                </div>
+                <span class="pm-status due">08:00 م</span>
+              </div>
+
+              <div class="pm-bottom-nav">
+                <span class="active">اليوم</span>
+                <span>أدويتي</span>
+                <span>السجل</span>
+              </div>
+            </div>
+          </div>
+          <p class="preview-caption">معاينة تفاعلية لتصميم التطبيق العصري (جرّب الضغط على 🌙 أو زر «تم تناول الدواء»)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <h2>مصمم لراحة المريض وطمأنينة العائلة</h2>
+          <p>كل تفصيل داخل «دوائي» وُضع ليكون واضحاً وسهل الاستخدام يومياً بدون تعقيد.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-num">01</div>
+            <h3>تنبيهات أندرويد دقيقة في الخلفية</h3>
+            <p>يستخدم نظام المنبّهات الأصلي في أندرويد لإرسال الإشعار مع الصوت والاهتزاز في الموعد المحدد حتى لو كان التطبيق مغلقاً أو الشاشة مقفلة.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-num">02</div>
+            <h3>جدولة ذكية لكل دواء</h3>
+            <p>اختر التكرار «كل 4 أو 6 أو 8 أو 12 ساعة» مع حساب المواعيد تلقائياً، أو حدد أوقاتاً ثابتة يومياً مع تحديد العلاقة بالأكل ومدة العلاج.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-num">03</div>
+            <h3>واجهة عصرية مريحة لكبار السن</h3>
+            <p>ألوان هادئة، بطاقات مميزة بالألوان، وضع ليلي مريح للعين، وزر فوري لتكبير الخطوط لتسهيل القراءة على الجميع.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-num">04</div>
+            <h3>متابعة الالتزام والعمل بدون إنترنت</h3>
+            <p>حلقة إنجاز يومية وسجل تاريخي للجرعات المأخوذة والمتخطاة، مع حفظ جميع البيانات محلياً على هاتفك بخصوصية تامة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install Guide Section -->
+    <section class="install-section" id="how-to-install">
+      <div class="container">
+        <div class="section-heading">
+          <h2>طريقة التثبيت على هاتف أندرويد</h2>
+          <p>ثلاث خطوات سريعة لتشغيل التطبيق على جهازك خلال دقيقة واحدة.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-index">1</span>
+            <h3>حمّل ملف APK</h3>
+            <p>اضغط على زر «تحميل التطبيق للأندرويد» بالأعلى لتنزيل ملف <code>Dawai-v1.0.apk</code> على هاتفك.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-index">2</span>
+            <h3>اسمح بالتثبيت</h3>
+            <p>افتح الملف بعد اكتمال التحميل، وإذا طلب الهاتف الإذن اختر «السماح من هذا المصدر» ثم اضغط «تثبيت».</p>
+          </div>
+          <div class="step-card">
+            <span class="step-index">3</span>
+            <h3>فعّل الإشعارات</h3>
+            <p>عند فتح «دوائي» لأول مرة، اسمح بصلاحية الإشعارات والمنبّهات الدقيقة لتصلك رسائل التذكير تلقائياً.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>تطبيق <strong>دوائي</strong> — أداة مساعدة لتنظيم مواعيد الدواء (لا يغني عن استشارة الطبيب أو الصيدلي).</p>
+      <a href="#download" class="footer-link">العودة لزر التحميل ↑</a>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
