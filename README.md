@@ -6,3 +6,4 @@
 - **`index.html` / `styles.css` / `app.js`**: صفحة التحميل الرسمية والمُعاينة التفاعلية.
 - **`downloads/dawai-v1.0.apk`**: نسخة التثبيت المباشر لأجهزة أندرويد (الإصدار `1.0.0`).
 - **`flutter_app/`**: الشيفرة المصدرية الكاملة لتطبيق Flutter.
+رابط التحميل https://mikelraouf0-ux.github.io/dawai-app/
